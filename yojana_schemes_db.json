@@ -1,0 +1,2422 @@
+[
+  {
+    "scheme_id": "SCHEME_001",
+    "scheme_name": "Assam Orunodoi Scheme",
+    "scheme_type": "Welfare Scheme",
+    "description": "A flagship initiative by the Assam Government to empower women from economically weaker households, providing monthly financial assistance to improve access to healthcare, nutrition, and education.",
+    "benefits": {
+      "financial": "₹1,250 per month directly into the bank account of eligible women",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": null,
+        "max": null
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Assam"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Women from economically weaker households enrolled under the National Food Security Act (NFSA)"
+    },
+    "documents_required": [
+      "Ration Card"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": null,
+      "official_website": "https://assam.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2020,
+      "implementing_body": "Government of Assam",
+      "ministry": "Government of Assam",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Women Empowerment",
+      "Economically Weaker Households",
+      "Welfare Scheme"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_002",
+    "scheme_name": "Bihar Mukhyamantri Kanya Utthan Yojana",
+    "scheme_type": "Scholarship",
+    "description": "A one-time incentive of ₹50,000 to girls who complete their graduation to promote female education",
+    "benefits": {
+      "financial": "One-time payment of ₹50,000",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Bihar"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Must be enrolled in Graduation completed from a recognized university in Bihar"
+    },
+    "documents_required": [
+      "Graduation certificate",
+      "Identity proof",
+      "Residence proof"
+    ],
+    "application": {
+      "mode": "Online",
+      "apply_link": "http://edubihar.gov.in/",
+      "official_website": "http://edubihar.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2018,
+      "implementing_body": "Government of Bihar",
+      "ministry": "Government of Bihar",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Education",
+      "Scholarship",
+      "Female Empowerment"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_003",
+    "scheme_name": "Bihar Student Credit Card Scheme",
+    "scheme_type": "Education Loan Scheme",
+    "description": "The Bihar Student Credit Card Scheme is a government-backed education loan scheme that provides financial assistance to students in Bihar for pursuing higher education.",
+    "benefits": {
+      "financial": "Up to ₹4 lakh education loan at 1% interest rate, no collateral or guarantee required",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": 25
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "Student"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Bihar"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Must be a resident of Bihar, must be pursuing higher education"
+    },
+    "documents_required": [
+      "Aadhaar card",
+      "Residence certificate",
+      "Income certificate",
+      "Mark sheets and certificates of previous education"
+    ],
+    "application": {
+      "mode": "Online",
+      "apply_link": "DRCC website",
+      "official_website": "https://www.education.bih.nic.in/"
+    },
+    "metadata": {
+      "launch_year": 2016,
+      "implementing_body": "Government of Bihar, Department of Education",
+      "ministry": "Government of Bihar, Department of Education",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Education Loan",
+      "Student Credit Card",
+      "Bihar Government Scheme"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_004",
+    "scheme_name": "Biju Swasthya Kalyan Yojana",
+    "scheme_type": "Health Insurance",
+    "description": "A universal health coverage scheme providing free healthcare to all people of Odisha in government health institutions",
+    "benefits": {
+      "financial": null,
+      "non_financial": "Free healthcare up to DHH levels in government health institutions"
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Odisha"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Families covered under NFSA/SFSS within Odisha"
+    },
+    "documents_required": [
+      "BSKY Smart Health Card",
+      "NFSA/SFSS card"
+    ],
+    "application": {
+      "mode": "Offline",
+      "apply_link": null,
+      "official_website": "https://bsky.odisha.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2017,
+      "implementing_body": "Government of Odisha",
+      "ministry": "Government of Odisha",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Health Insurance",
+      "Universal Health Coverage",
+      "Odisha Government Scheme"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_005",
+    "scheme_name": "Chhattisgarh Mukhyamantri Suposhan Abhiyan",
+    "scheme_type": "Health and Nutrition",
+    "description": "A state-wide campaign to combat malnutrition and anaemia in Chhattisgarh, providing nutritious meals to mothers and children",
+    "benefits": {
+      "financial": null,
+      "non_financial": "Nutritious meals to mothers and children, aiming to make Chhattisgarh malnutrition-free in three years"
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 18
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Chhattisgarh"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Malnourished children and pregnant/lactating women"
+    },
+    "documents_required": [
+      "Aadhaar card",
+      "Ration card",
+      "Birth certificate"
+    ],
+    "application": {
+      "mode": "Offline",
+      "apply_link": null,
+      "official_website": "https://www.cgstate.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2019,
+      "implementing_body": "Government of Chhattisgarh",
+      "ministry": "Government of Chhattisgarh",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Malnutrition",
+      "Anaemia",
+      "Health",
+      "Nutrition",
+      "Chhattisgarh"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_006",
+    "scheme_name": "Dayanand Social Security Scheme",
+    "scheme_type": "Pension Scheme",
+    "description": "A social security scheme providing monthly pension to senior citizens, disabled persons, single women, and HIV/AIDS patients",
+    "benefits": {
+      "financial": "Monthly pension of ₹2,500 to elderly residents aged 60+, ₹750 to disabled individuals",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 60,
+        "max": null
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Goa"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Senior citizens, disabled persons, single women, and HIV/AIDS patients"
+    },
+    "documents_required": [
+      "Age proof",
+      "Disability certificate",
+      "Income certificate",
+      "Residence proof"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.goa.gov.in/",
+      "official_website": "https://www.goa.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2001,
+      "implementing_body": "Government of Goa",
+      "ministry": "Government of Goa",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Social Security",
+      "Pension Scheme",
+      "Senior Citizens",
+      "Disabled Persons",
+      "Single Women",
+      "HIV/AIDS Patients"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_007",
+    "scheme_name": "Delhi Mahila Samman Yojana",
+    "scheme_type": "Women Empowerment",
+    "description": "A scheme to provide financial assistance to women in Delhi, aiming to empower them financially and socially.",
+    "benefits": {
+      "financial": "1000 rupees per month",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": null
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "Non-Government Employee",
+        "Non-Pensioner"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Delhi"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Not an income tax payer, not a government employee, not a pensioner"
+    },
+    "documents_required": [
+      "Age Proof",
+      "Income Certificate",
+      "Residence Proof",
+      "Identity Proof"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.delhi.gov.in/",
+      "official_website": "https://www.delhi.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2024,
+      "implementing_body": "Government of Delhi",
+      "ministry": "Government of Delhi",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Women Empowerment",
+      "Financial Assistance",
+      "Delhi Government Schemes"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_008",
+    "scheme_name": "Haryana Mukhyamantri Vivah Shagun Yojana",
+    "scheme_type": "Marriage Assistance Scheme",
+    "description": "The Haryana Mukhyamantri Vivah Shagun Yojana is a scheme launched by the Government of Haryana to provide financial assistance to girls belonging to economically weaker sections of society for their marriage.",
+    "benefits": {
+      "financial": "Financial assistance of Rs. 71,000 to girls for their marriage",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": null
+      },
+      "gender": "Female",
+      "income": {
+        "max": 150000,
+        "min": null
+      },
+      "category": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "EWS"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Haryana"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "The girl must be a resident of Haryana and her family's annual income must not exceed Rs. 1.5 lakhs"
+    },
+    "documents_required": [
+      "Aadhaar card",
+      "Income certificate",
+      "Caste certificate",
+      "Age proof",
+      "Residence proof",
+      "Marriage invitation card"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.haryanawelfareschemes.com/",
+      "official_website": "https://www.haryanawelfareschemes.com/"
+    },
+    "metadata": {
+      "launch_year": 2015,
+      "implementing_body": "Department of Women and Child Development, Government of Haryana",
+      "ministry": "Department of Women and Child Development, Government of Haryana",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Marriage Assistance",
+      "Girl Child",
+      "Economically Weaker Sections",
+      "Haryana Government Schemes"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_009",
+    "scheme_name": "Haryana Parivar Pehchan Patra",
+    "scheme_type": "Family Identification",
+    "description": "A unique family ID scheme to streamline documentation of family records and enable smooth delivery of citizen-centric services",
+    "benefits": {
+      "financial": null,
+      "non_financial": "Simplified access to various government services, digitization of family records, and easy tracking of family details"
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Haryana"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Must be a resident of Haryana"
+    },
+    "documents_required": [
+      "Aadhaar card",
+      "Ration card",
+      "Voter ID",
+      "Address proof"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://meraparivar.haryana.gov.in/",
+      "official_website": "https://meraparivar.haryana.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2015,
+      "implementing_body": "Government of Haryana",
+      "ministry": "Government of Haryana",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Family ID",
+      "Citizen-centric services",
+      "Digital governance"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_010",
+    "scheme_name": "Jagananna Amma Vodi Scheme",
+    "scheme_type": "Education Welfare Scheme",
+    "description": "A flagship education welfare scheme of the Andhra Pradesh government that provides financial assistance to mothers or recognized guardians of school-going children",
+    "benefits": {
+      "financial": "₹15,000 per year to mothers or recognized guardians of school-going children",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Andhra Pradesh"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Mothers or recognized guardians of school-going children"
+    },
+    "documents_required": [
+      "Income Certificate",
+      "Aadhaar Card",
+      "Ration Card",
+      "School Certificate"
+    ],
+    "application": {
+      "mode": "Offline",
+      "apply_link": null,
+      "official_website": "https://www.ap.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2020,
+      "implementing_body": "Government of Andhra Pradesh",
+      "ministry": "Government of Andhra Pradesh",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Education",
+      "Welfare",
+      "Women Empowerment",
+      "Andhra Pradesh"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_011",
+    "scheme_name": "Jharkhand Savitribai Phule Kishori Samridhi Yojana",
+    "scheme_type": "Education and Empowerment",
+    "description": "A scheme to provide financial support and encourage education among girls in Jharkhand, particularly those from BPL families",
+    "benefits": {
+      "financial": null,
+      "non_financial": "Financial aid for education and prevention of early marriages"
+    },
+    "eligibility": {
+      "age": {
+        "min": 13,
+        "max": 18
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Jharkhand"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Girls studying in Classes 8-12 from BPL families"
+    },
+    "documents_required": [
+      "Aadhaar card",
+      "BPL certificate",
+      "School ID card"
+    ],
+    "application": {
+      "mode": "Online",
+      "apply_link": "https://www.jharkhand.gov.in/",
+      "official_website": "https://www.jharkhand.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2020,
+      "implementing_body": "Department of Women, Child Development and Social Security, Government of Jharkhand",
+      "ministry": "Department of Women, Child Development and Social Security, Government of Jharkhand",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Education",
+      "Empowerment",
+      "Girl Child",
+      "BPL Families"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_012",
+    "scheme_name": "Kalaignar Magalir Urimai Thogai Thittam",
+    "scheme_type": "Social Welfare",
+    "description": "A social welfare initiative to provide a monthly allowance to eligible women in Tamil Nadu",
+    "benefits": {
+      "financial": "Monthly allowance of Rs 1,000",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 21,
+        "max": 60
+      },
+      "gender": "Female",
+      "income": {
+        "max": 200000,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Tamil Nadu"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Family income should not exceed Rs 2 lakh per annum"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Income Certificate",
+      "Bank Account Passbook"
+    ],
+    "application": {
+      "mode": "Online",
+      "apply_link": "https://kmut.tn.gov.in/",
+      "official_website": "https://kmut.tn.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2023,
+      "implementing_body": "Government of Tamil Nadu",
+      "ministry": "Government of Tamil Nadu",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Women Empowerment",
+      "Social Welfare",
+      "Monthly Allowance"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_013",
+    "scheme_name": "KALIA Scheme",
+    "scheme_type": "Agricultural Support Scheme",
+    "description": "The Krushak Assistance for Livelihood and Income Augmentation (KALIA) scheme is an initiative by the Odisha Government to support small, marginal, and landless farmers, as well as those involved in sharecropping, fishing, and animal herding.",
+    "benefits": {
+      "financial": "Crop loans of up to Rs. 50,000 without interest, financial support, livelihood support, cultivation support, and insurance support",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": 60
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "Farmers",
+        "Cultivators",
+        "Croppers",
+        "Landless Agricultural Labourers",
+        "Sharecroppers",
+        "Fishermen",
+        "Animal Herders"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Odisha"
+        ]
+      },
+      "land_ownership_required": true,
+      "special_conditions": "Small, marginal, and landless farmers, as well as those involved in sharecropping, fishing, and animal herding"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Bank Account Passbook",
+      "Land Ownership Documents",
+      "Income Certificate"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://kalia.odisha.gov.in/",
+      "official_website": "https://kalia.odisha.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2019,
+      "implementing_body": "Government of Odisha",
+      "ministry": "Government of Odisha",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Agriculture",
+      "Farmers",
+      "Odisha",
+      "KALIA Scheme",
+      "Crop Loan",
+      "Financial Support"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_014",
+    "scheme_name": "Kanyashree Prakalpa",
+    "scheme_type": "Education and Empowerment",
+    "description": "The West Bengal Kanyashree Prakalpa scheme provides financial assistance to West Bengal females to help them pay for their education",
+    "benefits": {
+      "financial": "Annual scholarship of Rs. 1000 to unmarried girls aged 13-18 years and a one-time grant of Rs. 25,000 to unmarried girls aged 18 years",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 13,
+        "max": 18
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "West Bengal"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Unmarried girls"
+    },
+    "documents_required": [
+      "Age proof",
+      "Income certificate",
+      "Residence proof",
+      "Bank account details"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "www.wbkanyashree.gov.in",
+      "official_website": "www.wbkanyashree.gov.in"
+    },
+    "metadata": {
+      "launch_year": 2013,
+      "implementing_body": "Government of West Bengal",
+      "ministry": "Government of West Bengal",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Education",
+      "Empowerment",
+      "Women",
+      "Girls"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_015",
+    "scheme_name": "Karnataka Anna Bhagya Scheme",
+    "scheme_type": "Food Security",
+    "description": "The scheme aims to provide free rice for eligible BPL (Below Poverty Line) residents of the state of Karnataka to alleviate hunger among economically vulnerable individuals and ensure food security.",
+    "benefits": {
+      "financial": "7-10 kg of free rice per person monthly",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "BPL",
+        "AAY"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Karnataka"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "BPL and AAY cardholders"
+    },
+    "documents_required": [
+      "BPL/AAY card",
+      "Ration card",
+      "Aadhaar card"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://sevasindhu.karnataka.gov.in/",
+      "official_website": "https://www.fcs.karnataka.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2013,
+      "implementing_body": "Food, Civil Supplies & Consumer Affairs Department, Government of Karnataka",
+      "ministry": "Food, Civil Supplies & Consumer Affairs Department, Government of Karnataka",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Food Security",
+      "BPL",
+      "AAY",
+      "Rice Distribution"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_016",
+    "scheme_name": "Karnataka Gruha Jyothi Scheme",
+    "scheme_type": "Free Electricity Scheme",
+    "description": "A flagship initiative to provide free electricity to households, especially to the economically weaker sections, up to 200 units",
+    "benefits": {
+      "financial": "Free electricity up to 200 units",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "All"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Karnataka"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Economically weaker section households"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Income Certificate",
+      "Electricity Bill"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.karnataka.gov.in/",
+      "official_website": "https://www.karnataka.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2023,
+      "implementing_body": "Government of Karnataka",
+      "ministry": "Government of Karnataka",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Free Electricity",
+      "Gruha Jyothi Scheme",
+      "Karnataka Government Schemes"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_017",
+    "scheme_name": "Karnataka Gruha Lakshmi Scheme",
+    "scheme_type": "Financial Assistance",
+    "description": "A government scheme focused on helping women financially by giving them monthly cash support to appreciate housewives' contributions and boost their confidence and independence.",
+    "benefits": {
+      "financial": "2000 Rupees per month",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": 60
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "Housewife"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Karnataka"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Must be a resident of Karnataka and a housewife"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Bank Account Details"
+    ],
+    "application": {
+      "mode": "Online",
+      "apply_link": "https://www.karnataka.gov.in/",
+      "official_website": "https://www.karnataka.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2023,
+      "implementing_body": "Government of Karnataka",
+      "ministry": "Government of Karnataka",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Women Empowerment",
+      "Financial Assistance",
+      "Housewife Support"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_018",
+    "scheme_name": "Kerala Karunya Health Scheme",
+    "scheme_type": "Health Insurance",
+    "description": "A health insurance scheme introduced by the Government of Kerala to provide financial assistance for the treatment of serious diseases and medical conditions for individuals from economically weaker sections of society.",
+    "benefits": {
+      "financial": "Provides a health cover of Rs. 5 lakhs per family per year for secondary and tertiary care hospitalization",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Kerala"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Economically weaker sections of society, bottom 40% of the Kerala population"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Income Certificate"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.sha.kerala.gov.in/",
+      "official_website": "https://www.sha.kerala.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2019,
+      "implementing_body": "Kerala State Health Agency (SHA)",
+      "ministry": "Kerala State Health Agency (SHA)",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Health Insurance",
+      "Kerala Government Scheme",
+      "EWS",
+      "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_019",
+    "scheme_name": "Kerala Snehapoorvam Scholarship scheme",
+    "scheme_type": "Scholarship",
+    "description": "Financial aid for orphaned children in Kerala, providing educational support from Class 1 to Degree and professional level",
+    "benefits": {
+      "financial": null,
+      "non_financial": "Scholarship amount to support education"
+    },
+    "eligibility": {
+      "age": {
+        "min": 5,
+        "max": 25
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Kerala"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Children who have lost one or both parents"
+    },
+    "documents_required": [
+      "Birth certificate",
+      "Death certificate of parent(s)",
+      "Income certificate",
+      "Aadhaar card"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.kssm.kerala.gov.in/",
+      "official_website": "https://www.kssm.kerala.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2013,
+      "implementing_body": "Kerala Social Security Mission",
+      "ministry": "Kerala Social Security Mission",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Scholarship",
+      "Orphaned children",
+      "Education",
+      "Kerala"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_020",
+    "scheme_name": "Krishak Bandhu Scheme",
+    "scheme_type": "Farmer Welfare Scheme",
+    "description": "The Krishak Bandhu Scheme is a farmer welfare programme introduced by the West Bengal government to strengthen the agricultural sector and support cultivators financially.",
+    "benefits": {
+      "financial": "Financial aid of up to ₹10,000 per year and death benefits to West Bengal farmers",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": 60
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "Farmers",
+        "Landless Labourers"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "West Bengal"
+        ]
+      },
+      "land_ownership_required": true,
+      "special_conditions": "Must be a resident of West Bengal and engaged in farming or landless labour"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Voter ID Card",
+      "Bank Account Passbook",
+      "Land Documents"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://wbkrishakbandhu.net/",
+      "official_website": "https://wbkrishakbandhu.net/"
+    },
+    "metadata": {
+      "launch_year": 2018,
+      "implementing_body": "Department of Agriculture, Government of West Bengal",
+      "ministry": "Department of Agriculture, Government of West Bengal",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Farmer Welfare",
+      "Agricultural Support",
+      "Financial Assistance"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_021",
+    "scheme_name": "Ladli Laxmi Yojana",
+    "scheme_type": "Girl Child Empowerment Scheme",
+    "description": "A scheme introduced by the Government of Madhya Pradesh to support the education and economic status of girls in the state",
+    "benefits": {
+      "financial": "Financial help of Rs. 1,43,000 to eligible girls, structured payments at educational milestones, and a final substantial amount at age 21 to support higher education or entrepreneurship",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 21
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Madhya Pradesh"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Girl child born in Madhya Pradesh"
+    },
+    "documents_required": [
+      "Birth Certificate",
+      "Residence Proof",
+      "Income Certificate",
+      "Bank Account Details"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://mp.gov.in/",
+      "official_website": "https://mp.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2007,
+      "implementing_body": "Government of Madhya Pradesh",
+      "ministry": "Government of Madhya Pradesh",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Girl Child Empowerment",
+      "Education",
+      "Economic Empowerment",
+      "Madhya Pradesh Government Schemes"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_022",
+    "scheme_name": "Lakshmir Bhandar Scheme",
+    "scheme_type": "Financial Assistance",
+    "description": "A scheme to provide financial support to women belonging to economically disadvantaged segments of society in West Bengal",
+    "benefits": {
+      "financial": null,
+      "non_financial": "Financial assistance to meet daily needs expenses"
+    },
+    "eligibility": {
+      "age": {
+        "min": 25,
+        "max": 60
+      },
+      "gender": "Female",
+      "income": {
+        "max": 50000,
+        "min": null
+      },
+      "category": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "EWS"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "West Bengal"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Women from economically weaker sections of society"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Income Certificate",
+      "Bank Account Details"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://wb.gov.in/lakshmir-bhandar-scheme",
+      "official_website": "https://wb.gov.in"
+    },
+    "metadata": {
+      "launch_year": 2021,
+      "implementing_body": "Government of West Bengal",
+      "ministry": "Government of West Bengal",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Women Empowerment",
+      "Financial Assistance",
+      "Economically Weaker Sections"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_023",
+    "scheme_name": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
+    "scheme_type": "Health Insurance Scheme",
+    "description": "A flagship health insurance scheme launched by the Government of Maharashtra to provide accessible, high-quality, and cashless healthcare services to the residents of the state.",
+    "benefits": {
+      "financial": "Cashless healthcare services up to Rs. 1.5 lakhs per family per year for listed medical procedures and treatments",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 100
+      },
+      "gender": "All",
+      "income": {
+        "max": 1000000,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "All"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Maharashtra"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Families living below the poverty line, marginalized communities, and other vulnerable groups"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Income Certificate",
+      "Domicile Certificate"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://mjpy.gov.in/",
+      "official_website": "https://nhm.maharashtra.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2012,
+      "implementing_body": "National Health Mission, Government of Maharashtra",
+      "ministry": "National Health Mission, Government of Maharashtra",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Health Insurance",
+      "Cashless Treatment",
+      "Maharashtra Government Scheme"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_024",
+    "scheme_name": "Mukhyamantri Amrutam Yojana",
+    "scheme_type": "Health Insurance",
+    "description": "A health insurance scheme launched by the Government of Gujarat to provide access to quality medical care for Below Poverty Line (BPL) families",
+    "benefits": {
+      "financial": "Financial assistance for medical treatment up to Rs. 2 lakhs per family per year, coverage for serious diseases such as cancer, kidney transplant, and heart surgery",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "BPL"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Gujarat"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Families with an annual income of less than Rs. 1.5 lakhs"
+    },
+    "documents_required": [
+      "BPL ration card",
+      "Aadhaar card",
+      "Income certificate"
+    ],
+    "application": {
+      "mode": "Offline",
+      "apply_link": null,
+      "official_website": "https://www.magujarat.com/"
+    },
+    "metadata": {
+      "launch_year": 2012,
+      "implementing_body": "Government of Gujarat",
+      "ministry": "Government of Gujarat",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Health Insurance",
+      "BPL Families",
+      "Gujarat Government Schemes"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_025",
+    "scheme_name": "Mukhyamantri Chiranjeevi Swasthya Bima Yojana",
+    "scheme_type": "Health Insurance",
+    "description": "A health insurance scheme providing cashless health cover up to ₹25 lakh per family",
+    "benefits": {
+      "financial": "Cashless health cover up to ₹25 lakh per family per year",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "All"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Rajasthan"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": ""
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Income Certificate"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://sso.rajasthan.gov.in/",
+      "official_website": "https://www.rajasthan.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2021,
+      "implementing_body": "Government of Rajasthan",
+      "ministry": "Government of Rajasthan",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Health Insurance",
+      "Cashless Treatment",
+      "Rajasthan Government Scheme"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_026",
+    "scheme_name": "Mukhyamantri Kanya Kelavani Yojana",
+    "scheme_type": "Education",
+    "description": "A scheme to promote education of the girl child and address gender disparity in education",
+    "benefits": {
+      "financial": null,
+      "non_financial": "Financial assistance for education, decreased dropout rate of girls"
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 18
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Gujarat"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Girl child"
+    },
+    "documents_required": [
+      "Birth certificate",
+      "Income certificate",
+      "Residence proof",
+      "Admission proof"
+    ],
+    "application": {
+      "mode": "Offline",
+      "apply_link": null,
+      "official_website": "https://www.gujarat.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2006,
+      "implementing_body": "Government of Gujarat",
+      "ministry": "Government of Gujarat",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Education",
+      "Girl Child",
+      "Gujarat"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_027",
+    "scheme_name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+    "scheme_type": "Welfare Scheme",
+    "description": "The scheme provides regular monthly financial support to economically weaker women in Maharashtra",
+    "benefits": {
+      "financial": "₹1,500 monthly financial assistance",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Maharashtra"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Economically weaker women"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof"
+    ],
+    "application": {
+      "mode": "Online",
+      "apply_link": "https://majhiladki.bahin.yojana.maharashtra.gov.in",
+      "official_website": "https://www.maharashtra.gov.in"
+    },
+    "metadata": {
+      "launch_year": 2024,
+      "implementing_body": "Government of Maharashtra",
+      "ministry": "Government of Maharashtra",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Women Empowerment",
+      "Financial Assistance",
+      "Maharashtra Government Scheme"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_028",
+    "scheme_name": "Mukhyamantri Tirth Darshan Yojana",
+    "scheme_type": "Pilgrimage Scheme",
+    "description": "A scheme introduced by the Madhya Pradesh Government for senior citizens to undertake pilgrimages",
+    "benefits": {
+      "financial": "Free pilgrimage for senior citizens above 60 years of age",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 60,
+        "max": null
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Madhya Pradesh"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Senior citizens of Madhya Pradesh"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Age Proof",
+      "Income Certificate",
+      "Residence Proof"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.mptirthdarshan.gov.in/",
+      "official_website": "https://www.mptirthdarshan.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2012,
+      "implementing_body": "Madhya Pradesh Government",
+      "ministry": "Madhya Pradesh Government",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Pilgrimage",
+      "Senior Citizens",
+      "Madhya Pradesh"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_029",
+    "scheme_name": "Mukhya Mantrir Nijut Moina Scheme 2.0",
+    "scheme_type": "Education",
+    "description": "A monthly financial assistance scheme to increase girls' enrolment in higher education and combat child marriage in Assam",
+    "benefits": {
+      "financial": null,
+      "non_financial": "Monthly financial assistance to eligible girl students"
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "Student"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Assam"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Girl students of the state"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Certificate",
+      "Student ID"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.directorateofhighereducation.assam.gov.in/",
+      "official_website": "https://www.directorateofhighereducation.assam.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2024,
+      "implementing_body": "Directorate of Higher Education, Government of Assam",
+      "ministry": "Directorate of Higher Education, Government of Assam",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Education",
+      "Girl Child",
+      "Financial Assistance",
+      "Assam Government Scheme"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_030",
+    "scheme_name": "Mukhya Mantri Himachal Health Care Scheme (HIMCARE)",
+    "scheme_type": "Health Insurance",
+    "description": "A health insurance initiative taken by the government of Himachal Pradesh to provide cashless treatment coverage to left-out families",
+    "benefits": {
+      "financial": "Cashless treatment coverage up to Rs. 5 lakhs per family per year, free medical treatment in empanelled government hospitals across the state",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "All"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Himachal Pradesh"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Families not covered under Ayushman Bharat or other health insurance schemes"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Income Certificate",
+      "Residence Proof"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://himcare.hp.gov.in/",
+      "official_website": "https://himcare.hp.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2019,
+      "implementing_body": "Himachal Pradesh Swasthya Bima Yojana Society",
+      "ministry": "Himachal Pradesh Swasthya Bima Yojana Society",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Health Insurance",
+      "Cashless Treatment",
+      "Government Scheme",
+      "Himachal Pradesh"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_031",
+    "scheme_name": "Punjab Atta Dal Scheme",
+    "scheme_type": "Food Security",
+    "description": "The scheme provides 5 kg of wheat per family member every month to beneficiary families in Punjab",
+    "benefits": {
+      "financial": "5 kg of wheat per family member every month",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Punjab"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Beneficiary families with ration cards"
+    },
+    "documents_required": [
+      "Ration Card"
+    ],
+    "application": {
+      "mode": "Offline",
+      "apply_link": null,
+      "official_website": "https://foodsuppb.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2012,
+      "implementing_body": "Department of Food, Civil Supplies and Consumer Affairs, Government of Punjab",
+      "ministry": "Department of Food, Civil Supplies and Consumer Affairs, Government of Punjab",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Food Security",
+      "Ration Scheme",
+      "Wheat Distribution"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_032",
+    "scheme_name": "Rajasthan Indira Gandhi Free Smartphone Yojana",
+    "scheme_type": "Digital Empowerment",
+    "description": "A scheme to provide free smartphones with internet connectivity to female heads of Chiranjeevi families in Rajasthan, aiming to bridge the digital divide and promote digital literacy",
+    "benefits": {
+      "financial": "Free smartphone and free internet connectivity for 3 years",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": null
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Rajasthan"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Female head of Chiranjeevi family"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Chiranjeevi Family Card",
+      "Residence Proof"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.rajasthan.gov.in/",
+      "official_website": "https://www.rajasthan.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2025,
+      "implementing_body": "Government of Rajasthan",
+      "ministry": "Government of Rajasthan",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Digital Empowerment",
+      "Women Empowerment",
+      "Free Smartphone",
+      "Internet Connectivity"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_033",
+    "scheme_name": "Rajiv Gandhi Kisan Nyay Yojana",
+    "scheme_type": "Agricultural Support Scheme",
+    "description": "The scheme provides financial assistance to farmers in Chhattisgarh to support their agricultural activities",
+    "benefits": {
+      "financial": "Financial assistance of up to Rs. 10,000 per acre for farmers",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": 65
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "Farmer"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Chhattisgarh"
+        ]
+      },
+      "land_ownership_required": true,
+      "special_conditions": "Must be a resident of Chhattisgarh and have a valid farmer ID"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Farmer ID",
+      "Bank Account Passbook"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://cgstate.gov.in/",
+      "official_website": "https://cgstate.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2020,
+      "implementing_body": "Government of Chhattisgarh",
+      "ministry": "Government of Chhattisgarh",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Agriculture",
+      "Farmers",
+      "Financial Assistance",
+      "Chhattisgarh"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_034",
+    "scheme_name": "Rythu Bandhu Scheme",
+    "scheme_type": "Agriculture Investment Support Scheme",
+    "description": "A scheme to support farm investment, providing financial assistance to farmers in Telangana",
+    "benefits": {
+      "financial": "Financial assistance of Rs. 10,000 per acre per year, paid in two installments of Rs. 5,000 per acre per season",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "Farmers"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Telangana"
+        ]
+      },
+      "land_ownership_required": true,
+      "special_conditions": "Must be a farmer in Telangana"
+    },
+    "documents_required": [
+      "Aadhaar card",
+      "Land records",
+      "Bank account details"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.telangana.gov.in/",
+      "official_website": "https://www.telangana.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2018,
+      "implementing_body": "Government of Telangana",
+      "ministry": "Government of Telangana",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Agriculture",
+      "Farmers",
+      "Investment Support",
+      "Telangana"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_035",
+    "scheme_name": "Tamil Nadu Chief Minister Breakfast Scheme",
+    "scheme_type": "Social Welfare Scheme",
+    "description": "The scheme aims to provide nutritious breakfast to primary school children from 1st to 5th standard studying in Government schools on all school working days to address malnutrition and motivate regular school attendance.",
+    "benefits": {
+      "financial": null,
+      "non_financial": "Nutritious breakfast meal provided to primary school children"
+    },
+    "eligibility": {
+      "age": {
+        "min": 6,
+        "max": 11
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "Student"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Tamil Nadu"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Children studying in Government schools from 1st to 5th standard"
+    },
+    "documents_required": [
+      "Student ID card",
+      "School admission proof"
+    ],
+    "application": {
+      "mode": "Offline",
+      "apply_link": null,
+      "official_website": "https://www.tn.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2022,
+      "implementing_body": "Government of Tamil Nadu",
+      "ministry": "Government of Tamil Nadu",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Education",
+      "Nutrition",
+      "Child Welfare",
+      "Social Welfare"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_036",
+    "scheme_name": "Telangana Kalyana Lakshmi/Shaadi Mubarak scheme",
+    "scheme_type": "Marriage Assistance Scheme",
+    "description": "A scheme to provide financial assistance to families of brides from economically weaker sections, to help them perform their daughter's marriage without debt",
+    "benefits": {
+      "financial": "Financial assistance of Rs. 1,00,116 for Kalyana Lakshmi scheme and Rs. 1,00,116 for Shaadi Mubarak scheme",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": null
+      },
+      "gender": "Female",
+      "income": {
+        "max": 200000,
+        "min": null
+      },
+      "category": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Telangana"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "The bride must be a resident of Telangana, and the family income should not exceed Rs. 2 lakhs per annum"
+    },
+    "documents_required": [
+      "Aadhaar card",
+      "Income certificate",
+      "Caste certificate",
+      "Age proof",
+      "Residence proof",
+      "Bank account details"
+    ],
+    "application": {
+      "mode": "Online",
+      "apply_link": "https://telanganaepass.cgg.gov.in/",
+      "official_website": "https://www.telangana.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2014,
+      "implementing_body": "Government of Telangana",
+      "ministry": "Government of Telangana",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Marriage Assistance",
+      "Women Empowerment",
+      "Economically Weaker Sections"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_037",
+    "scheme_name": "Telangana KCR Kit Scheme",
+    "scheme_type": "Welfare Program",
+    "description": "A scheme providing financial and medical assistance to pregnant women undergoing delivery at government hospitals in Telangana, aiming to improve maternal and infant health",
+    "benefits": {
+      "financial": "Nutrition Kit including 1 Kg of Nutrition Mix Powder, 1 Kg of Dates, 3 Bottles of Iron Syrup, 500 Gms of Ghee, 1 Cup, and 200 Gms of Peanut Chikki",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Telangana"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Pregnant women delivering at government hospitals"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Pregnancy proof"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.telangana.gov.in/",
+      "official_website": "https://www.telangana.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2017,
+      "implementing_body": "Government of Telangana",
+      "ministry": "Government of Telangana",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Pregnancy Assistance",
+      "Maternal Health",
+      "Infant Mortality Reduction"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_038",
+    "scheme_name": "Uttarakhand Mukhyamantri Mahila Sashaktikaran Yojana",
+    "scheme_type": "Women Empowerment",
+    "description": "A scheme to empower women in Uttarakhand by providing them with various benefits and support",
+    "benefits": {
+      "financial": null,
+      "non_financial": "Financial assistance, skill development, and other support to women"
+    },
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": 60
+      },
+      "gender": "Female",
+      "income": {
+        "max": 300000,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "Homemaker",
+        "Working Women"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Uttarakhand"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Women who are victims of violence, abuse, or other forms of exploitation"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Income Certificate",
+      "Residence Proof"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://uk.gov.in",
+      "official_website": "https://women.uk.gov.in"
+    },
+    "metadata": {
+      "launch_year": 2020,
+      "implementing_body": "Department of Women and Child Development, Government of Uttarakhand",
+      "ministry": "Department of Women and Child Development, Government of Uttarakhand",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Women Empowerment",
+      "Uttarakhand",
+      "Financial Assistance"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_039",
+    "scheme_name": "Uttar Pradesh Bhagya Laxmi Yojana",
+    "scheme_type": "Girl Child Welfare Scheme",
+    "description": "The Uttar Pradesh Bhagya Laxmi Yojana is a scheme launched by the Government of Uttar Pradesh to provide financial assistance to girl children",
+    "benefits": {
+      "financial": "Financial assistance of Rs 3000 in class 6, Rs 5000 in class 8, and Rs 2 lakh at the time of marriage",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 18
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Uttar Pradesh"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "The girl child must be a resident of Uttar Pradesh and must be born after the scheme's launch"
+    },
+    "documents_required": [
+      "Birth Certificate",
+      "Aadhar Card",
+      "Income Certificate",
+      "Residence Certificate"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://www.up.gov.in/",
+      "official_website": "https://www.up.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2022,
+      "implementing_body": "Government of Uttar Pradesh",
+      "ministry": "Government of Uttar Pradesh",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Girl Child Welfare",
+      "Financial Assistance",
+      "Uttar Pradesh Government Schemes"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_040",
+    "scheme_name": "Uttar Pradesh Kanya Sumangala Yojana",
+    "scheme_type": "Social Welfare Scheme",
+    "description": "A scheme to provide financial support to families with girl children, aiming to enhance their well-being and quality of life.",
+    "benefits": {
+      "financial": null,
+      "non_financial": "Financial assistance to families with girl children, especially for schooling and education."
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "Female",
+      "income": {
+        "max": 300000,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "All"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Uttar Pradesh"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Parents of the girl child should be natives of Uttar Pradesh."
+    },
+    "documents_required": [
+      "Birth certificate of the girl child",
+      "Income certificate",
+      "Residence proof",
+      "Identity proof"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://mksy.up.gov.in/",
+      "official_website": "https://mksy.up.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2019,
+      "implementing_body": "Government of Uttar Pradesh",
+      "ministry": "Government of Uttar Pradesh",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Girl Child Welfare",
+      "Education",
+      "Financial Assistance",
+      "Social Welfare"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_041",
+    "scheme_name": "West Bengal Swasthya Sathi Scheme",
+    "scheme_type": "Health Insurance",
+    "description": "A state-sponsored health insurance program designed to offer cashless medical treatment to West Bengal residents, reducing substantial healthcare costs incurred by individuals.",
+    "benefits": {
+      "financial": "Cashless healthcare facilities of up to ₹5 lakh per family on an annual basis",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 0,
+        "max": 0
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "All"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "West Bengal"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Permanent resident of West Bengal"
+    },
+    "documents_required": [
+      "Residence proof",
+      "Identity proof",
+      "Family income certificate"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://swasthyasathi.gov.in/",
+      "official_website": "https://swasthyasathi.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2016,
+      "implementing_body": "Government of West Bengal",
+      "ministry": "Government of West Bengal",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Health Insurance",
+      "Cashless Treatment",
+      "West Bengal Government Scheme"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_042",
+    "scheme_name": "YSR Cheyutha Scheme",
+    "scheme_type": "Women Empowerment",
+    "description": "A social empowerment initiative to provide financial assistance to women from backward and marginalized communities in Andhra Pradesh",
+    "benefits": {
+      "financial": "Financial Assistance of Rs. 75,000/- in 4 equal installments of Rs. 18,750",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 45,
+        "max": 60
+      },
+      "gender": "Female",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "SC",
+        "ST",
+        "OBC",
+        "Minority"
+      ],
+      "occupation": [],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Andhra Pradesh"
+        ]
+      },
+      "land_ownership_required": false,
+      "special_conditions": "Not already covered under YSR Pension Kanuka"
+    },
+    "documents_required": [],
+    "application": {
+      "mode": "Both",
+      "apply_link": null,
+      "official_website": "https://www.ap.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2019,
+      "implementing_body": "Department of Panchayati Raj and Rural Development, Government of Andhra Pradesh",
+      "ministry": "Department of Panchayati Raj and Rural Development, Government of Andhra Pradesh",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Women Empowerment",
+      "Financial Assistance",
+      "Andhra Pradesh"
+    ]
+  },
+  {
+    "scheme_id": "SCHEME_043",
+    "scheme_name": "YSR Rythu Bharosa",
+    "scheme_type": "Agricultural Support Scheme",
+    "description": "The YSR Rythu Bharosa scheme aims to provide financial assistance to farmer families in Andhra Pradesh, specifically for meeting investment during crop seasons.",
+    "benefits": {
+      "financial": "Financial assistance of Rs 13,500 per year to eligible farmers in three installments",
+      "non_financial": null
+    },
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": 65
+      },
+      "gender": "All",
+      "income": {
+        "max": null,
+        "min": null
+      },
+      "category": [
+        "All"
+      ],
+      "occupation": [
+        "Farmer"
+      ],
+      "residence": {
+        "type": "All",
+        "states": [
+          "Andhra Pradesh"
+        ]
+      },
+      "land_ownership_required": true,
+      "special_conditions": "Must be a farmer family"
+    },
+    "documents_required": [
+      "Aadhaar number",
+      "Mobile number",
+      "Address proof"
+    ],
+    "application": {
+      "mode": "Both",
+      "apply_link": "https://ysrrythubharosa.ap.gov.in/",
+      "official_website": "https://ysrrythubharosa.ap.gov.in/"
+    },
+    "metadata": {
+      "launch_year": 2019,
+      "implementing_body": "Government of Andhra Pradesh",
+      "ministry": "Government of Andhra Pradesh",
+      "last_updated": "2026-04-14"
+    },
+    "tags": [
+      "Agriculture",
+      "Farmer Support",
+      "Financial Assistance"
+    ]
+  }
+]

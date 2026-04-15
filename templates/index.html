@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>योजना AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <section class="hero-card">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="brand-hi">योजना</span> AI</p>
+        <h1><span class="brand-hi">योजना</span> AI helps people find matching government schemes faster.</h1>
+        <p class="hero-text">
+          Paste your details in one paragraph like age, state, caste/category, income, occupation, and land ownership.
+          If something is missing, the app will ask only the follow-up fields it still needs.
+        </p>
+      </div>
+      <div class="hero-stat">
+        <span id="schemeCount">43</span>
+        <small>schemes loaded</small>
+      </div>
+    </section>
+
+    <main class="grid">
+      <section class="panel input-panel">
+        <div class="panel-heading">
+          <h2>Your Information</h2>
+          <p>Natural language first, structured form only where needed.</p>
+        </div>
+
+        <form id="intakeForm" class="intake-form">
+          <label class="field">
+            <span>Tell us about yourself</span>
+            <textarea
+              id="narrative"
+              name="narrative"
+              rows="8"
+              placeholder="Example: My name is Anita. I am 25 years old, female, from Assam, OBC category, annual income is 1,80,000, and I am a homemaker."
+            ></textarea>
+          </label>
+          <div class="action-row">
+            <button id="voiceBtn" type="button" class="secondary-btn">Speak Input</button>
+            <button id="analyzeBtn" type="submit" class="primary-btn">Find Matching Schemes</button>
+          </div>
+        </form>
+
+        <section id="questionSection" class="question-section hidden">
+          <div class="panel-heading compact">
+            <h3>Missing Details</h3>
+            <p>Answer these so we can improve the matching.</p>
+          </div>
+          <form id="followupForm" class="followup-grid"></form>
+          <button id="continueBtn" type="button" class="secondary-btn">Continue Matching</button>
+        </section>
+      </section>
+
+      <section class="panel result-panel">
+        <div class="panel-heading">
+          <h2>Recommendations</h2>
+          <p id="statusLine">Your matched schemes will appear here.</p>
+        </div>
+
+        <div id="profileChips" class="chip-row"></div>
+        <div id="summaryCard" class="summary-card hidden"></div>
+        <div id="results" class="results-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <template id="resultTemplate">
+    <article class="scheme-card">
+      <div class="scheme-topline">
+        <div>
+          <p class="scheme-type"></p>
+          <h3 class="scheme-name"></h3>
+        </div>
+        <span class="score-badge"></span>
+      </div>
+      <p class="scheme-description"></p>
+      <div class="benefit-box"></div>
+      <div class="mini-section">
+        <strong>Why this matches</strong>
+        <ul class="reason-list"></ul>
+      </div>
+      <div class="mini-section caution-wrap hidden">
+        <strong>Things to verify</strong>
+        <ul class="caution-list"></ul>
+      </div>
+      <div class="meta-grid">
+        <div>
+          <span class="meta-label">Apply Mode</span>
+          <span class="apply-mode"></span>
+        </div>
+        <div>
+          <span class="meta-label">Documents</span>
+          <span class="documents"></span>
+        </div>
+      </div>
+      <div class="links-row"></div>
+    </article>
+  </template>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
